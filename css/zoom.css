@@ -1,0 +1,24 @@
+/* ./css/zoom.css of UFO-Timeline-Images for timeline-images.bauska.org */
+.zoom-container {
+  width: 400px; /* Adjust to your desired size */
+  height: 300px;
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: zoom-in;
+  position: relative;
+}
+.zoom-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+  transform-origin: center center;
+}
+
+/* State when clicked */
+.zoom-container.zoomed {
+  cursor: zoom-out;
+}
+.zoom-container.zoomed .zoom-image {
+  transform: scale(2.5); /* Zoom level */
+}
